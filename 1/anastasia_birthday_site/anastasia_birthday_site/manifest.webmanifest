@@ -1,9 +1,0 @@
-{
-  "name": "С днём рождения, Анастасия!",
-  "short_name": "Для Анастасии",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#100817",
-  "theme_color": "#100817",
-  "icons": []
-}
