@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#100817">
+<meta name="description" content="Маленький праздничный сюрприз для Анастасии">
+<link rel="manifest" href="manifest.webmanifest">
+<title>С днём рождения, Анастасия!</title>
+<style>
+:root{--gold:#ffd99a;--pink:#ef8be9;--purple:#8e42c8;--ink:#100817}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden}
+body{font-family:Georgia,'Times New Roman',serif;color:#fff8f1;background:radial-gradient(ellipse at 50% 42%,#39204d 0%,#1b1028 42%,#09060e 100%);}
+body:before{content:"";position:fixed;inset:-30%;pointer-events:none;background:radial-gradient(ellipse at 20% 30%,#a43ebd35,transparent 30%),radial-gradient(ellipse at 80% 70%,#f2ad5b20,transparent 28%),radial-gradient(ellipse at 50% 50%,#54227d30,transparent 45%);filter:blur(35px);animation:aurora 14s ease-in-out infinite alternate}
+@keyframes aurora{to{transform:translate(4%, -3%) scale(1.12);filter:blur(48px) hue-rotate(18deg)}}
+.page{position:relative;isolation:isolate;width:100%;height:100svh;min-height:460px;max-width:1600px;margin:auto;padding:clamp(10px,2.1vh,24px) clamp(12px,3vw,48px) clamp(8px,1.5vh,18px);display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:clamp(7px,1.2vh,16px);overflow:hidden}
+.garland{position:absolute;top:0;left:2%;right:2%;height:clamp(45px,9vh,95px);pointer-events:none;z-index:-1;border-top:1px solid #e8b86d55;border-radius:50% 50% 0 0/40% 40% 0 0;filter:drop-shadow(0 0 7px #ffbd6b)}
+.garland:before{content:"✦　♛　✧　✦　♕　✧　✦　♛　✧　✦";position:absolute;top:8px;left:0;width:100%;text-align:center;letter-spacing:clamp(4px,2vw,28px);font-size:clamp(13px,2vw,25px);color:var(--gold);text-shadow:0 0 12px #ffbd6b}
+header{text-align:center;padding-top:clamp(22px,5vh,55px);position:relative}
+.eyebrow{font:600 clamp(8px,1vw,12px)/1.2 Arial,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:#e5c4ff;opacity:.88;margin-bottom:clamp(3px,.8vh,10px)}
+h1{font-size:clamp(28px,5.1vw,68px);line-height:.98;font-weight:400;margin:0;color:var(--gold);text-shadow:0 0 12px #f4a85c88,0 0 35px #d47aff55;font-style:italic}
+h1 span{display:inline-block;color:#ef9aeb;text-shadow:0 0 14px #df65e6aa}
+.subtitle{margin:clamp(5px,1vh,12px) auto 0;color:#f6dfbd;font-size:clamp(11px,1.45vw,18px);font-style:italic;letter-spacing:.02em;text-shadow:0 0 10px #e6a3ff55}
+.main{min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(130px,18%);gap:clamp(10px,2vw,30px);align-items:center;position:relative}
+.player-wrap{width:min(100%,1120px);justify-self:center;position:relative;border:1px solid #ffd99a;border-radius:clamp(13px,2vw,25px);padding:clamp(5px,.8vw,10px);background:linear-gradient(135deg,#ffd99a44,#9e53d544 45%,#ffd99a33);box-shadow:0 0 0 1px #e7a5ff22,0 0 22px #d28aff66,0 0 65px #e9a45b25;overflow:hidden}
+.player-inner{position:relative;border-radius:clamp(9px,1.5vw,18px);overflow:hidden;background:#08050d;aspect-ratio:16/7.2;display:grid;place-items:center}
+video{display:block;width:100%;height:100%;object-fit:contain;background:#08050d}
+.play-cover{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(6px,1.2vh,13px);background:linear-gradient(0deg,#08050d99,#08050d1c),url('assets/poster.jpg') center/cover no-repeat;cursor:pointer;transition:opacity .45s,visibility .45s;border:0;color:white;font:inherit}
+.play-cover:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at center,#a74ed333,transparent 48%)}
+.play-cover.hidden{opacity:0;visibility:hidden;pointer-events:none}
+.play-icon{position:relative;width:clamp(58px,8vw,100px);height:clamp(58px,8vw,100px);border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font:clamp(25px,4vw,42px)/1 Arial,sans-serif;padding-left:5px;background:#1a102a99;box-shadow:0 0 20px #ffc97888,inset 0 0 18px #f7c37a22;transition:transform .25s}
+.play-cover:hover .play-icon{transform:scale(1.08)}
+.play-label{position:relative;font:600 clamp(13px,1.7vw,20px)/1.2 Arial,sans-serif;text-shadow:0 2px 8px #000}
+.play-hint{position:relative;color:#f2d8fa;font:clamp(10px,1.2vw,14px)/1.2 Arial,sans-serif}
+.corner-note{position:absolute;right:0;top:4%;font:italic clamp(10px,1.2vw,15px)/1.25 Georgia,serif;color:#f4c4ef;text-align:center;transform:rotate(5deg);text-shadow:0 0 9px #e58bff}
+.sweeper{position:relative;align-self:end;justify-self:center;width:100%;max-height:100%;object-fit:contain;object-position:bottom center;filter:drop-shadow(0 0 18px #b15bd766);animation:maid 3.8s ease-in-out infinite;transform-origin:70% 82%}
+@keyframes maid{0%,100%{transform:rotate(0) translateY(0)}35%{transform:rotate(-1.6deg) translateY(-4px)}70%{transform:rotate(1.4deg) translateY(1px)}}
+.footer{position:relative;text-align:center;min-height:clamp(35px,7vh,75px);display:flex;flex-direction:column;justify-content:center;align-items:center;padding-right:clamp(95px,16vw,210px)}
+.wish{font-style:italic;font-size:clamp(17px,2.5vw,31px);color:var(--gold);text-shadow:0 0 14px #f4b65d77;margin:0}
+.smallwish{font:clamp(9px,1vw,12px)/1.4 Arial,sans-serif;color:#d9c2e9;margin-top:4px;letter-spacing:.08em}
+.money{position:absolute;z-index:-1;color:#d8b27b99;border:1px solid #d8b27b66;background:linear-gradient(135deg,#7c5a3766,#d4ad6a22);font:10px Georgia,serif;padding:5px 9px;border-radius:3px;box-shadow:0 0 10px #e7b66b22;animation:drift 9s ease-in-out infinite}
+.money:after{content:"₽";font-size:17px;margin-left:5px;color:#edcf9a}
+.m1{top:26%;left:3%;transform:rotate(-19deg)}.m2{top:18%;right:4%;transform:rotate(15deg);animation-delay:-3s}.m3{bottom:15%;left:15%;transform:rotate(9deg);animation-delay:-6s}.m4{bottom:20%;right:22%;transform:rotate(-12deg);animation-delay:-1s}
+@keyframes drift{0%,100%{translate:0 0}50%{translate:0 -16px}}
+.spark{position:absolute;color:#ffdda0;text-shadow:0 0 12px #ffc66b;animation:twinkle 2.8s ease-in-out infinite;pointer-events:none}.s1{top:24%;left:21%}.s2{top:15%;right:25%;animation-delay:-1s}.s3{bottom:21%;left:8%;animation-delay:-2s}.s4{bottom:29%;right:8%;animation-delay:-.6s}
+@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1.25)}}
+.end-message{display:none;margin-top:5px;color:#f5d6ff;font:italic 13px Georgia,serif}.end-message.show{display:block}
+@media(max-width:650px){
+ .page{padding: max(9px,env(safe-area-inset-top)) 12px max(8px,env(safe-area-inset-bottom));grid-template-rows:auto minmax(0,1fr) auto;gap:5px}
+ .garland{height:42px}.garland:before{letter-spacing:5px;font-size:13px}
+ header{padding-top:clamp(26px,5.5vh,48px)}.eyebrow{font-size:8px;letter-spacing:.24em}h1{font-size:clamp(27px,8.2vw,42px);line-height:1.02}.subtitle{font-size:clamp(10px,3vw,13px);max-width:94%;line-height:1.25}
+ .main{display:flex;align-items:center;justify-content:center;padding-bottom:clamp(62px,13vh,108px)}
+ .player-wrap{width:100%;padding:5px;border-radius:15px;transform:translateY(-2vh)}.player-inner{aspect-ratio:16/9;border-radius:10px}
+ .play-icon{width:64px;height:64px;font-size:29px}.play-label{font-size:14px}.play-hint{font-size:11px}
+ .sweeper{position:absolute;right:-8px;bottom:-2px;width:auto;height:clamp(112px,24vh,190px);max-width:42%;object-fit:contain;object-position:bottom right;z-index:2;pointer-events:none}
+ .corner-note{right:4px;top:auto;bottom:clamp(112px,23vh,186px);font-size:9px}
+ .footer{min-height:clamp(42px,8vh,70px);padding:0 30% 0 0;align-items:flex-start;text-align:left;justify-content:center}
+ .wish{font-size:clamp(14px,4vw,19px);line-height:1.15}.smallwish{font-size:8px;letter-spacing:.03em}
+ .money{font-size:8px;padding:3px 6px}.money:after{font-size:12px}.m1{top:18%;left:1%}.m2{top:20%;right:2%}.m3{bottom:14%;left:5%}.m4{display:none}
+ .s1{top:19%;left:12%}.s2{top:13%;right:12%}.s3{bottom:16%;left:15%}.s4{bottom:32%;right:5%}
+}
+@media(max-height:650px) and (max-width:650px){header{padding-top:24px}h1{font-size:clamp(24px,6.7vw,34px)}.subtitle{margin-top:3px}.main{padding-bottom:54px}.player-wrap{transform:translateY(-1vh)}.sweeper{height:105px}.corner-note{bottom:102px}.footer{min-height:35px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="page">
+ <div class="garland" aria-hidden="true"></div>
+ <div class="money m1" aria-hidden="true">1000</div><div class="money m2" aria-hidden="true">5000</div><div class="money m3" aria-hidden="true">2000</div><div class="money m4" aria-hidden="true">500</div>
+ <span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span><span class="spark s4">✧</span>
+ <header>
+  <div class="eyebrow">A LITTLE WORLD MADE FOR YOU ✦</div>
+  <h1>С днём рождения,<br><span>Анастасия!</span> ♡</h1>
+  <p class="subtitle">Пусть сбываются мечты, а каждый день приносит радость и приятные сюрпризы</p>
+ </header>
+ <main class="main">
+  <section class="player-wrap" aria-label="Поздравительное видео">
+   <div class="player-inner">
+    <video id="birthdayVideo" playsinline preload="metadata" poster="assets/poster.jpg">
+     <source src="assets/pozdravlenie.mp4" type="video/mp4">
+     Твой браузер не поддерживает воспроизведение видео.
+    </video>
+    <button class="play-cover" id="playCover" aria-label="Воспроизвести поздравление">
+     <span class="play-icon">▶</span>
+     <span class="play-label">Твоё поздравление</span>
+     <span class="play-hint">Нажми, чтобы посмотреть ♡</span>
+    </button>
+   </div>
+  </section>
+  <div class="corner-note">Убираем лишние<br>денежки ;)</div>
+  <img class="sweeper" src="assets/sweeper.png" alt="Девушка с метлой подметает денежки">
+ </main>
+ <footer class="footer">
+  <p class="wish">Пусть в жизни будет<br>как можно больше счастья! ♡</p>
+  <div class="smallwish">Ты делаешь этот мир чуточку светлее ✨</div>
+  <div class="end-message" id="endMessage">И пусть впереди ждёт ещё много прекрасного! ♡</div>
+ </footer>
+</div>
+<script>
+const video=document.getElementById('birthdayVideo');
+const cover=document.getElementById('playCover');
+const endMessage=document.getElementById('endMessage');
+cover.addEventListener('click',async()=>{
+  try{await video.play();cover.classList.add('hidden');video.setAttribute('controls','controls');}
+  catch(e){cover.querySelector('.play-hint').textContent='Нажми ещё раз, чтобы запустить видео';}
+});
+video.addEventListener('ended',()=>endMessage.classList.add('show'));
+video.addEventListener('pause',()=>{if(video.ended)endMessage.classList.add('show')});
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) { window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{})); }
+</script>
+</body>
+</html>
